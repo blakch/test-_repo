@@ -1,0 +1,7 @@
+output/
+data/used_news_history.json
+__pycache__/
+*.pyc
+.env
+fonts/*.otf
+fonts/*.ttf
